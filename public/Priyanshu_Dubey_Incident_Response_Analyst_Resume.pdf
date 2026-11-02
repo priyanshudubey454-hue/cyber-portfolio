@@ -1,0 +1,633 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 10 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.276 841.89 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F1-1 8 0 R
+/F2 9 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 10799
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.141176 .290196 .607843 rg
+BT /F2 20 Tf 24 TL ET
+BT 1 0 0 1 200.968 797.89 Tm (PRIYANSHU DUBEY) Tj T* ET
+.309804 .356863 .415686 rg
+BT /F1 8.4 Tf 10.08 TL ET
+.309804 .356863 .415686 rg
+BT 1 0 0 1 160.8062 778.89 Tm (Delhi, India) Tj T* ET
+.141176 .419608 .556863 rg
+.141176 .419608 .556863 RG
+.35 w
+.141176 .419608 .556863 rg
+BT 1 0 0 1 214.3478 778.89 Tm (priyanhudubey454@gmail.com) Tj T* ET
+.141176 .419608 .556863 RG
+.35 w
+n 214.3478 777.89 m 330.251 777.89 l S
+.141176 .419608 .556863 rg
+BT 1 0 0 1 64.3574 765.89 Tm (linkedin.com/in/priyanshu-dubey-a14553361) Tj T* ET
+.141176 .419608 .556863 RG
+.35 w
+n 64.3574 764.89 m 229.1654 764.89 l S
+.141176 .419608 .556863 rg
+BT 1 0 0 1 240.6902 765.89 Tm (github.com/priyanshudubey454-hue) Tj T* ET
+.141176 .419608 .556863 RG
+.35 w
+n 240.6902 764.89 m 374.225 764.89 l S
+.141176 .419608 .556863 rg
+BT 1 0 0 1 385.7498 765.89 Tm (cyber-portfolio-brown-sigma.vercel.app) Tj T* ET
+.141176 .419608 .556863 RG
+.35 w
+n 385.7498 764.89 m 530.9186 764.89 l S
+.141176 .290196 .607843 RG
+1.4 w
+n 42 753.89 m 553 753.89 l S
+.141176 .290196 .607843 rg
+BT /F2 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 42 738.89 Tm (PROFESSIONAL SUMMARY) Tj T* ET
+.788235 .823529 .87451 RG
+.65 w
+n 198.0072 734.89 m 553 734.89 l S
+.133333 .168627 .211765 rg
+BT /F1 8.55 Tf 10.26 TL ET
+BT 1 0 0 1 42 719.89 Tm (Cybersecurity postgraduate \(MCA - Cybersecurity\) with hands-on lab and project experience reviewing Windows security events,) Tj T* ET
+BT 1 0 0 1 42 707.69 Tm (analyzing network traffic, and assessing vulnerabilities. Familiar with Windows Event Viewer, Wireshark, Linux, and incident response) Tj T* ET
+BT 1 0 0 1 42 695.49 Tm (fundamentals. Seeking to contribute to incident triage, evidence review, and clear investigation documentation in an Incident Response) Tj T* ET
+BT 1 0 0 1 42 683.29 Tm (& Handling team.) Tj T* ET
+.141176 .290196 .607843 rg
+BT /F2 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 42 666.09 Tm (INCIDENT RESPONSE & TECHNICAL SKILLS) Tj T* ET
+.788235 .823529 .87451 RG
+.65 w
+n 285.6168 662.09 m 553 662.09 l S
+.133333 .168627 .211765 rg
+BT /F2 8.45 Tf 10.14 TL ET
+BT 1 0 0 1 42 647.09 Tm (Incident response:) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 122.1289 647.09 Tm (Triage fundamentals, security-event review, phishing awareness) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.45 Tf 10.14 TL ET
+BT 1 0 0 1 42 633.09 Tm (Evidence & network:) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 130.1142 633.09 Tm (Windows Event Viewer, Wireshark, packet capture; TCP/IP, DNS, HTTP/HTTPS) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.45 Tf 10.14 TL ET
+BT 1 0 0 1 42 619.09 Tm (Security tools:) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 105.6937 619.09 Tm (Nmap, Burp Suite, Wazuh \(lab use\), Metasploit) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.45 Tf 10.14 TL ET
+BT 1 0 0 1 42 605.09 Tm (Systems & scripting:) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 131.0521 605.09 Tm (Windows 11, Linux, VMware, Python, Bash, SQL, Git/GitHub) Tj T* ET
+.141176 .290196 .607843 rg
+BT /F2 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 42 587.09 Tm (PROJECTS) Tj T* ET
+.788235 .823529 .87451 RG
+.65 w
+n 112.212 583.09 m 553 583.09 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 568.09 Tm (Packet Sentinel - Network Packet Analyzer) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 555.89 Tm (Built a Python-based packet-analysis application with a web interface; documented the project and live demo.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 544.89 Tm (GitHub: https://github.com/priyanshudubey454-hue/packet_sentinel) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 543.89 m 267.9992 543.89 l S
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 534.39 Tm (Live site: https://packet-sentinel-zeta.vercel.app/) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 533.39 m 206.7368 533.39 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 517.09 Tm (FraudShield Pro - Python/Streamlit Dashboard) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 504.89 Tm (Created a fraud-detection dashboard prototype with transaction analysis and anomaly-detection components.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 493.89 Tm (GitHub: https://github.com/priyanshudubey454-hue/fraud_detection_project) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 492.89 m 293.3888 492.89 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 476.59 Tm (Windows Security Event Review - VMware Lab) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 464.39 Tm (Reviewed Windows 11 Event Viewer records during controlled lab exercises to understand system activity and security events.) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 446.59 Tm (Metasploitable2 Vulnerability Assessment) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 434.39 Tm (Practised vulnerability assessment in an isolated VMware lab; documented findings, CVE analysis, and remediation recommendations.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 423.39 Tm (GitHub: https://github.com/priyanshudubey454-hue/metasploitable2-vulnerability-assessment) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 422.39 m 350.178 422.39 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 406.09 Tm (Wireshark Network Traffic Analysis) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 393.89 Tm (Practised packet capture and analysis, examining TCP/IP, DNS, and HTTP traffic in a Kali/Linux lab.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 382.89 Tm (GitHub: https://github.com/priyanshudubey454-hue/wireshark) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 381.89 m 248.6418 381.89 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 365.59 Tm (Linux Monitoring Dashboard) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 353.39 Tm (Linux system monitoring dashboard project.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 342.39 Tm (GitHub: https://github.com/priyanshudubey454-hue/linux-monitoring-dashboard) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 341.39 m 305.46 341.39 l S
+.133333 .168627 .211765 rg
+BT /F2 8.75 Tf 10.5 TL ET
+BT 1 0 0 1 42 325.09 Tm (Phishing Project) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 52 312.89 Tm (Phishing project materials and work samples.) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 301.89 Tm (GitHub: https://github.com/priyanshudubey454-hue/phishing) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 300.89 m 244.6252 300.89 l S
+.141176 .290196 .607843 rg
+BT /F2 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 42 284.59 Tm (EDUCATION) Tj T* ET
+.788235 .823529 .87451 RG
+.65 w
+n 118.1952 280.59 m 553 280.59 l S
+.133333 .168627 .211765 rg
+BT /F2 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 42 265.59 Tm (MCA - Cybersecurity | Indira Gandhi National Open University \(IGNOU\)) Tj T* ET
+.309804 .356863 .415686 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 502.875 265.59 Tm (2026-Present) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 42 249.09 Tm (Bachelor of Computer Applications \(BCA\) | Maharishi Dayanand University / Shikshapeeth College | CGPA: 6.3/10) Tj T* ET
+.309804 .356863 .415686 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 513.0787 249.09 Tm (2023-2026) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F2 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 42 232.59 Tm (Class XII \(CBSE\) | 86%) Tj T* ET
+.309804 .356863 .415686 rg
+BT /F1 8.35 Tf 10.02 TL ET
+BT 1 0 0 1 534.4296 232.59 Tm (2023) Tj T* ET
+.141176 .290196 .607843 rg
+BT /F2 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 42 216.09 Tm (CERTIFICATIONS & LABS) Tj T* ET
+.788235 .823529 .87451 RG
+.65 w
+n 187.8012 212.09 m 553 212.09 l S
+.133333 .168627 .211765 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 50 197.09 Tm (\177 SOC Analyst Level 1 & 2 Masterclass - Selfcode / Udemy \(July 2026\)) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 50 182.39 Tm (\177 Google Cybersecurity Professional Certificate) Tj T* ET
+.133333 .168627 .211765 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 50 167.69 Tm (\177 Cisco Networking Academy: Introduction to Cybersecurity | Networking Basics | Introduction to Packet Tracer) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 152.99 Tm (Coursera certificate: https://coursera.org/share/46ede81c16c9f8dd1757726b8150fcff) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 151.99 m 323.2152 151.99 l S
+.133333 .168627 .211765 rg
+BT /F1 8.2 Tf 9.84 TL ET
+BT 1 0 0 1 50 142.49 Tm (\177 TryHackMe: Top 30% globally | Silver League | 15+ rooms completed) Tj T* ET
+.141176 .419608 .556863 rg
+BT /F1 7.25 Tf 8.7 TL ET
+BT 1 0 0 1 52 130.79 Tm (TryHackMe profile: https://tryhackme.com/p/priyanhudubey454) Tj T* ET
+.141176 .419608 .556863 RG
+.3 w
+n 52 129.79 m 253.463 129.79 l S
+ 
+
+Q
+
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.686275 0.756863 0.803922 RG
+0.8 w
+n
+22 22 551.276 797.89 re
+S
+Q
+
+
+Q
+
+q
+0.0 0.0 595.276 841.89 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+46 128.89 507.276 81 re
+f*
+0.133333 0.168627 0.211765 rg
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 50 201.89 Tm
+<7f20534f4320416e616c797374204c6576656c203120262032204d6173746572636c617373202d2053656c66636f6465202f205564656d7920284a756c79203230323629> Tj
+T*
+ET
+0.133333 0.168627 0.211765 rg
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 50 186.89 Tm
+<7f20476f6f676c6520437962657273656375726974792050726f66657373696f6e616c204365727469666963617465> Tj
+T*
+ET
+0.141176 0.419608 0.556863 rg
+BT
+/F1-1 7.1 Tf
+8.52 TL
+ET
+BT
+1 0 0 1 60 174.89 Tm
+(Coursera certificate\072 https\072\057\057coursera\056org\057share\05746ede81c16c9f8dd1757726b8150fcff) Tj
+T*
+ET
+0.133333 0.168627 0.211765 rg
+BT
+/F1-1 7.8 Tf
+9.36 TL
+ET
+BT
+1 0 0 1 50 160.89 Tm
+<7f20436973636f204e6574776f726b696e672041636164656d793a20496e74726f64756374696f6e20746f2043796265727365637572697479207c204e6574776f726b696e6720426173696373207c20496e74726f64756374696f6e20746f205061636b657420547261636572> Tj
+T*
+ET
+0.133333 0.168627 0.211765 rg
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 50 145.89 Tm
+<7f205472794861636b4d653a20546f702033302520676c6f62616c6c79207c2053696c766572204c6561677565207c2031352b20726f6f6d7320636f6d706c65746564> Tj
+T*
+ET
+0.141176 0.419608 0.556863 rg
+BT
+/F1-1 7.1 Tf
+8.52 TL
+ET
+BT
+1 0 0 1 60 133.89 Tm
+(TryHackMe profile\072 https\072\057\057tryhackme\056com\057p\057priyanhudubey454) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+>>
+endobj
+11 0 obj
+<<
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072priyanhudubey454\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 318.5666 776.89 434.4698 787.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057priyanshu\055dubey\055a14553361)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 64.3574 763.89 229.1654 774.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 240.6902 763.89 374.225 774.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057cyber\055portfolio\055brown\055sigma\056vercel\056app)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 385.7498 763.89 530.9186 774.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057packet\137sentinel)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 542.89 267.9992 552.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057packet\055sentinel\055zeta\056vercel\056app\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 532.39 206.7368 542.39 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057fraud\137detection\137project)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 491.89 293.3888 501.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057metasploitable2\055vulnerability\055assessment)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 421.39 350.178 431.39 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057wireshark)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 380.89 248.6418 390.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057linux\055monitoring\055dashboard)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 340.39 305.46 350.39 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057priyanshudubey454\055hue\057phishing)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 299.89 244.6252 309.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057tryhackme\056com\057p\057priyanhudubey454)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52 128.79 253.463 138.79 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057coursera\056org\057share\05746ede81c16c9f8dd1757726b8150fcff)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 60 172.89 325.6039 182.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057tryhackme\056com\057p\057priyanhudubey454)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 60 131.89 257.2948 141.89 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+xref
+0 26
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000179 00000 n 
+0000000529 00000 n 
+0000011381 00000 n 
+0000011488 00000 n 
+0000011595 00000 n 
+0000011702 00000 n 
+0000011814 00000 n 
+0000011836 00000 n 
+0000011858 00000 n 
+0000012049 00000 n 
+0000012270 00000 n 
+0000012476 00000 n 
+0000012695 00000 n 
+0000012918 00000 n 
+0000013125 00000 n 
+0000013359 00000 n 
+0000013609 00000 n 
+0000013823 00000 n 
+0000014058 00000 n 
+0000014271 00000 n 
+0000014471 00000 n 
+0000014691 00000 n 
+trailer
+<<
+/Size 26
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+14892
+%%EOF
