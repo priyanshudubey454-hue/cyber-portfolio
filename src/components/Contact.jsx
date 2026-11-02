@@ -87,7 +87,7 @@ function Contact() {
           </a>
 
           <a
-            href="/Priyanshi_Dubey_VAPT_Resume_FullPage.pdf"
+            href="/Priyanshu_Dubey_Incident_Response_Analyst_Resume.pdf"
             download
             className="flex items-center gap-3 border border-pink-500 hover:bg-pink-600 px-6 py-3 rounded-xl transition"
           >
